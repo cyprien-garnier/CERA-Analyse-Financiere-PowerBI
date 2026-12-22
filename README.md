@@ -1,6 +1,3 @@
-# CERA-Analyse-Financiere-PowerBI
-Analyse financière et territoriale de la Caisse d'Épargne Rhône-Alpes (2022-2025) – Power BI, DAX et Power Query.
-
 # Caisse d'Épargne Rhône-Alpes
 ## Analyse de la performance financière et de l'implantation territoriale (2022-2025)
 
@@ -8,7 +5,7 @@ Analyse financière et territoriale de la Caisse d'Épargne Rhône-Alpes (2022-2
 
 Power BI · Power Query · DAX · Business Intelligence · Contrôle de gestion
 
-[Consulter le rapport PDF](Cyprien_Garnier_CERA_Analyse_2022-2025.pdf) | [Télécharger le rapport Power BI](Cyprien_Garnier_CERA_Analyse_2022-2025.pbix)
+[Consulter le rapport PDF](Caisse%20d%27%C3%89pargne%20Rh%C3%B4ne-Alpes%20%E2%80%94%20Analyse%20de%20la%20performance%20financi%C3%A8re%20et%20de%20l%27implantation%20territoriale%20%282022-2025%29.pdf) | [Télécharger le rapport Power BI](Cyprien_Garnier_CERA_Analyse_2022-2025.pbix..pbix)
 
 ![Synthèse stratégique](captures/Synthèe%20stratégique.png)
 
